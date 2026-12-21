@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Personal ForgeFlow data, not part of the repository
+ForgeFlow/
